@@ -66,7 +66,7 @@ stage('Docker Hub Credential Verification') {
 
         withCredentials([
             usernamePassword(
-                credentialsId: 'dockerhub-credentials',
+                credentialsId: 'dockerhub-credential',
                 usernameVariable: 'DOCKER_USERNAME',
                 passwordVariable: 'DOCKER_PASSWORD'
             )
@@ -75,7 +75,7 @@ stage('Docker Hub Credential Verification') {
             bat '''
                 @echo off
 
-                echo Checking Jenkins credentials...
+                echo Checking Jenkins credential...
 
                 echo Docker Username: %DOCKER_USERNAME%
 
