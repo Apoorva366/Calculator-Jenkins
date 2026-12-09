@@ -4,12 +4,12 @@ pipeline {
     
     // Use tools Name configured in Jenkins
     tools {
-        jdk 'JDK 25'
+        jdk 'JDK25'
         maven 'Maven-3.10'
     }
 
     environment {
-    DOCKER_REPO = 'dradityacr/calculator-jenkins'
+    DOCKER_REPO = 'apoorva1011/calculator-jenkins'
 }
 
 
@@ -114,7 +114,7 @@ stage('Push to Docker Hub') {
 
         withCredentials([
             usernamePassword(
-                credentialsId: 'dockerhub-credentials',
+                credentialsId: 'dockerhub-credential',
                 usernameVariable: 'DOCKER_USERNAME',
                 passwordVariable: 'DOCKER_PASSWORD'
             )
