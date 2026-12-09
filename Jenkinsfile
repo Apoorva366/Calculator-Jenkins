@@ -8,8 +8,8 @@ pipeline {
         maven 'Maven-3.10'
     }
 
-    environment {
-    DOCKER_REPO = 'apoorva366/calculator-jenkins'
+environment {
+    DOCKER_REPO = 'apoorva1011/calculator-jenkins'
 }
 
 
